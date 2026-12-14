@@ -2426,3 +2426,50 @@ body {
   font-weight: 800;
   margin-left: 0.35rem;
 }
+.hero-header {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .hero-header {
+    padding: 16px 12px;
+  }
+  .hero-content h2 {
+    font-size: 1.5rem;
+  }
+  .tab-btn {
+    font-size: 0.85rem;
+    padding: 8px 12px;
+  }
+}
+
+
+/*  */
+
+.navbar {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.navbar div {
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px;
+  }
+}
